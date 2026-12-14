@@ -53,6 +53,6 @@ To explore practical applications of Artificial Intelligence, Large Language Mod
 
 👨‍💻 Author
 
-Abdallah Ateya
+Abdallah Atieh
 
 GitHub: Abdallahatieh
